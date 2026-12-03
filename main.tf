@@ -26,8 +26,6 @@ resource "aws_instance" "workstation" {
   EOF
 }
 
-}
-
 resource "aws_security_group" "workstation" {
     name        = "allow-all-workstation"
     description = "Allow TLS inbound traffic and all outbound traffic"
